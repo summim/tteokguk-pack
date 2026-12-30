@@ -19,5 +19,5 @@
 
 | 이름 | 만든이 | 받는 곳 | 라이선스 |
 |---|---|---|---|
-| **Simple Voice Chat** 2.6.28 | Max Henkel (henkelmax) | https://modrinth.com/mod/simple-voice-chat · [소스](https://github.com/henkelmax/simple-voice-chat) | All Rights Reserved (출처를 적으면 모드 묶음에 쓸 수 있음) |
+| **Plasmo Voice** 2.2.2 | Plasmo (Apehum 외) | https://modrinth.com/mod/plasmo-voice · [소스](https://github.com/plasmoapp/plasmo-voice) | LGPL-3.0 |
 | **Talking Heads** 1.1.4 | ZipeStudio | https://modrinth.com/mod/talkingheads · [소스](https://github.com/ZipeStudio/TalkingHeads) | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) |
